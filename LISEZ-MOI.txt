@@ -1,0 +1,9 @@
+ARGENT DE POCHE — installation
+
+1. Héberger tous les fichiers de ce dossier ensemble sur un hébergement statique HTTPS (aucun serveur de données requis).
+2. Ouvrir l’adresse du site sur le téléphone.
+3. iPhone : Safari > Partager > Sur l’écran d’accueil (activer Ouvrir comme app web si proposé).
+   Android : Chrome > menu > Installer l’application ou Ajouter à l’écran d’accueil.
+4. Après le premier chargement en ligne, l’application fonctionne hors connexion grâce au service worker.
+
+Les montants et opérations sont enregistrés uniquement dans le stockage local du navigateur ; aucun envoi à un serveur. Le site lui-même doit être hébergé pour une installation standard. La sauvegarde JSON permet de conserver ou de transférer ses données. Ne pas effacer les données du navigateur sans sauvegarde.
